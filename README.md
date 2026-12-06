@@ -28,12 +28,12 @@
 
 <!-- projects:start -->
 <p align="center">
+  <a href="https://github.com/shohelex/dengue-alert-benchmark"><img src="assets/projects/dengue-alert-benchmark.svg" width="400" alt="dengue-alert-benchmark: Python project" /></a>
   <a href="https://github.com/shohelex/Accounted_Ingestion"><img src="assets/projects/accounted_ingestion.svg" width="400" alt="Accounted_Ingestion: Python project" /></a>
   <a href="https://github.com/shohelex/duplex-guard"><img src="assets/projects/duplex-guard.svg" width="400" alt="duplex-guard: Reliable 2-sided printing on Windows from any app" /></a>
   <a href="https://github.com/shohelex/spectra-federated-backdoor"><img src="assets/projects/spectra-federated-backdoor.svg" width="400" alt="spectra-federated-backdoor: PPO-driven backdoor attack on federated learning" /></a>
   <a href="https://github.com/shohelex/latex-sidekick"><img src="assets/projects/latex-sidekick.svg" width="400" alt="latex-sidekick: LaTeX papers like Overleaf, on your own machine" /></a>
   <a href="https://github.com/shohelex/Kubernetes_Research_V1"><img src="assets/projects/kubernetes_research_v1.svg" width="400" alt="Kubernetes_Research_V1: Multi-cluster pod scheduling with data residency" /></a>
-  <a href="https://github.com/shohelex/avoid-desk-rejection"><img src="assets/projects/avoid-desk-rejection.svg" width="400" alt="avoid-desk-rejection: Screens a manuscript the way a journal editor does" /></a>
 </p>
 <!-- projects:end -->
 
