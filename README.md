@@ -28,12 +28,12 @@
 
 <!-- projects:start -->
 <p align="center">
+  <a href="https://github.com/shohelex/slow-internet-fix"><img src="assets/projects/slow-internet-fix.svg" width="400" alt="slow-internet-fix: Windows toolkit that watches a flaky Wi-Fi connection: a background watchdog that applies gentle fixes by itself, and a live local dashboard with one-click fixes" /></a>
   <a href="https://github.com/shohelex/dengue-alert-benchmark"><img src="assets/projects/dengue-alert-benchmark.svg" width="400" alt="dengue-alert-benchmark: Python project" /></a>
   <a href="https://github.com/shohelex/Accounted_Ingestion"><img src="assets/projects/accounted_ingestion.svg" width="400" alt="Accounted_Ingestion: Python project" /></a>
   <a href="https://github.com/shohelex/duplex-guard"><img src="assets/projects/duplex-guard.svg" width="400" alt="duplex-guard: Reliable 2-sided printing on Windows from any app" /></a>
   <a href="https://github.com/shohelex/spectra-federated-backdoor"><img src="assets/projects/spectra-federated-backdoor.svg" width="400" alt="spectra-federated-backdoor: PPO-driven backdoor attack on federated learning" /></a>
   <a href="https://github.com/shohelex/latex-sidekick"><img src="assets/projects/latex-sidekick.svg" width="400" alt="latex-sidekick: LaTeX papers like Overleaf, on your own machine" /></a>
-  <a href="https://github.com/shohelex/Kubernetes_Research_V1"><img src="assets/projects/kubernetes_research_v1.svg" width="400" alt="Kubernetes_Research_V1: Multi-cluster pod scheduling with data residency" /></a>
 </p>
 <!-- projects:end -->
 
