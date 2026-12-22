@@ -31,12 +31,11 @@ END = "<!-- papers:end -->"
 PREPRINT_VENUES = re.compile(r"arxiv|ssrn|biorxiv|medrxiv|techrxiv|chemrxiv|engrxiv|research square|\bpreprints?\b", re.I)
 PAPERS_DIR = ROOT / "assets" / "papers"
 CARD_WIDTH, CHIP_WIDTH, ROW_HEIGHT = 712, 88, 72
+GAP = 6  # clear space under each card, because GitHub stacks images with none
 LINE_LENGTH = 88
 VENUE_LENGTH = 104
-ACCENTS = ("#a8620f", "#0a7569", "#c2442b", "#5546c0")
-CHIP_ACCENT = "#0a7569"
+ACCENT, WASH, INK, FAINT = "#1d4ed8", "#eef3fe", "#0b1220", "#526075"
 SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif"
-MONO = "ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace"
 
 
 def fetch(url):
@@ -220,27 +219,22 @@ def wrap(title):
     return [first, shorten(rest, LINE_LENGTH)]
 
 
-def frame(width, accent, body, height=ROW_HEIGHT):
-    gradient = (
-        f'<radialGradient id="tint" cx="1" cy=".5" r=".75">'
-        f'<stop offset="0" stop-color="{accent}" stop-opacity=".12"/>'
-        f'<stop offset="1" stop-color="{accent}" stop-opacity="0"/></radialGradient>'
-    )
-    box = f'x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="14"'
+def frame(width, body, height=ROW_HEIGHT):
     return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
-        f'viewBox="0 0 {width} {height}">\n<defs>{gradient}</defs>\n'
-        f'<rect {box} fill="#fff"/><rect {box} fill="url(#tint)" stroke="#e3e8f0"/>\n{body}\n</svg>\n'
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height + GAP}" '
+        f'viewBox="0 0 {width} {height + GAP}">\n'
+        f'<rect x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="12" fill="#fff" stroke="#dfe5ee"/>\n'
+        f'{body}\n</svg>\n'
     )
 
 
-def card(paper, accent):
+def card(paper):
     year = html.escape(str(paper["year"] or "—"))
     lines = wrap(paper["title"])
     top = 26 if len(lines) == 2 else 32
     title = "".join(
         f'<text x="76" y="{top + index * 18}" font-family="{SANS}" font-size="14" '
-        f'font-weight="600" fill="#0f1521">{html.escape(line)}</text>\n'
+        f'font-weight="600" fill="{INK}">{html.escape(line)}</text>\n'
         for index, line in enumerate(lines)
     )
     baseline = top + len(lines) * 18
@@ -248,24 +242,23 @@ def card(paper, accent):
     if is_preprint(paper):
         venue_x, venue_limit = 142, VENUE_LENGTH - 12
         tag = (
-            f'<rect x="76" y="{baseline - 12.5}" width="58" height="17" rx="8.500" fill="{accent}" fill-opacity=".14"/>\n'
+            f'<rect x="76" y="{baseline - 12.5}" width="58" height="17" rx="5" fill="{WASH}"/>\n'
             f'<text x="105" y="{baseline}" text-anchor="middle" font-family="{SANS}" font-size="10.500" '
-            f'font-weight="600" fill="{accent}">Preprint</text>\n'
+            f'font-weight="600" fill="{ACCENT}">Preprint</text>\n'
         )
     venue = html.escape(shorten(paper.get("venue") or "", venue_limit))
-    return frame(CARD_WIDTH, accent, (
-        f'<rect x="14" y="15" width="48" height="42" rx="9" fill="{accent}" fill-opacity=".13"/>\n'
-        f'<text x="38" y="41" text-anchor="middle" font-family="{MONO}" font-size="13" '
-        f'font-weight="600" fill="{accent}">{year}</text>\n'
+    return frame(CARD_WIDTH, (
+        f'<text x="40" y="41" text-anchor="middle" font-family="{SANS}" font-size="14" '
+        f'font-weight="600" fill="{ACCENT}">{year}</text>\n'
         f'{title}{tag}<text x="{venue_x}" y="{baseline}" font-family="{SANS}" font-size="12" '
-        f'fill="#4f5b70">{venue}</text>'
+        f'fill="{FAINT}">{venue}</text>'
     ))
 
 
 def chip(label):
-    return frame(CHIP_WIDTH, CHIP_ACCENT, (
+    return frame(CHIP_WIDTH, (
         f'<text x="{CHIP_WIDTH / 2}" y="41" text-anchor="middle" font-family="{SANS}" font-size="14" '
-        f'font-weight="600" fill="{CHIP_ACCENT}">{label} ↗</text>'
+        f'font-weight="600" fill="{ACCENT}">{label} ↗</text>'
     ))
 
 
@@ -275,9 +268,9 @@ def render(papers):
     wanted = {"pdf.svg": chip("PDF"), "read.svg": chip("Read")}
     rows = []
     ordered = sorted(papers, key=lambda item: (-item["year"], item["title"]))
-    for index, paper in enumerate(ordered):
+    for paper in ordered:
         name = f"{slug(paper['title'])}.svg"
-        wanted[name] = card(paper, ACCENTS[index % len(ACCENTS)])
+        wanted[name] = card(paper)
         link = html.escape(paper["link"])
         words = [paper["title"], "Preprint" if is_preprint(paper) else "", paper.get("venue"), str(paper["year"] or "")]
         alt = html.escape(". ".join(part for part in words if part))

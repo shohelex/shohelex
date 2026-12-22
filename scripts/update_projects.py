@@ -17,7 +17,7 @@ import sys
 import urllib.request
 from pathlib import Path
 
-from update_papers import ACCENTS, MONO, SANS, frame, shorten
+from update_papers import ACCENT, FAINT, INK, SANS, WASH, frame, shorten
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "projects.json"
@@ -39,6 +39,10 @@ ICONS = {
     ),
     "duplex-guard": '<path d="M6 8h15v22H6z"/><path d="M12 8V4h16v22h-7"/><path d="M10 15h7M10 20h7"/>',
     "spectra-federated-backdoor": '<path d="M2 17c3-12 6-12 9 0s6 12 9 0 6-12 12-4"/><path d="M2 29h30" opacity=".5"/>',
+    "Kubernetes_Research_V1": '<path d="M17 3l12 7v14l-12 7-12-7V10z"/><path d="M5 10l12 7 12-7M17 17v14"/>',
+    "slow-internet-fix": '<path d="M3 13c8-8 20-8 28 0M8 19c5-5 13-5 18 0M13 25c2.500-2.500 5.500-2.500 8 0"/>',
+    "dengue-alert-benchmark": '<path d="M4 4v26h27"/><path d="M10 24l6-8 5 4 8-12"/>',
+    "Accounted_Ingestion": '<path d="M17 3l12 5v9c0 7-5 12-12 14C10 29 5 24 5 17V8z"/><path d="M11 17l4.500 4.500 8-9"/>',
 }
 
 
@@ -85,19 +89,19 @@ def describe(repo, text):
     }
 
 
-def card(project, accent):
+def card(project):
     icon = ICONS.get(project["name"], DEFAULT_ICON)
     name = html.escape(shorten(project["name"], NAME_LENGTH))
     kind = html.escape(shorten(project["kind"], 20))
     text = html.escape(shorten(project["description"], TEXT_LENGTH))
-    return frame(CARD_WIDTH, accent, (
-        f'<rect x="14" y="21" width="42" height="42" rx="9" fill="{accent}" fill-opacity=".13"/>\n'
-        f'<g transform="translate(22 29) scale(.76)" fill="none" stroke="{accent}" stroke-width="2.200" '
+    return frame(CARD_WIDTH, (
+        f'<rect x="16" y="22" width="40" height="40" rx="10" fill="{WASH}"/>\n'
+        f'<g transform="translate(23.500 29.500) scale(.74)" fill="none" stroke="{ACCENT}" stroke-width="2.300" '
         f'stroke-linecap="round" stroke-linejoin="round">{icon}</g>\n'
-        f'<text x="68" y="38" font-family="{MONO}" font-size="15" font-weight="600" fill="#0f1521">{name}</text>\n'
-        f'<text x="386" y="37" text-anchor="end" font-family="{MONO}" font-size="10.500" '
-        f'font-weight="600" fill="{accent}">{kind}</text>\n'
-        f'<text x="68" y="58" font-family="{SANS}" font-size="12.500" fill="#283344">{text}</text>'
+        f'<text x="70" y="38" font-family="{SANS}" font-size="15" font-weight="600" fill="{INK}">{name}</text>\n'
+        f'<text x="384" y="37" text-anchor="end" font-family="{SANS}" font-size="11.500" '
+        f'font-weight="500" fill="{ACCENT}">{kind}</text>\n'
+        f'<text x="70" y="59" font-family="{SANS}" font-size="12.500" fill="{FAINT}">{text}</text>'
     ), CARD_HEIGHT)
 
 
@@ -106,9 +110,9 @@ def render(projects):
     CARDS_DIR.mkdir(parents=True, exist_ok=True)
     wanted = {}
     rows = []
-    for index, project in enumerate(projects):
+    for project in projects:
         file_name = f"{project['name'].lower()}.svg"
-        wanted[file_name] = card(project, ACCENTS[index % len(ACCENTS)])
+        wanted[file_name] = card(project)
         alt = html.escape(f"{project['name']}: {project['description']}")
         rows.append(
             f'  <a href="{html.escape(project["url"])}"><img src="assets/projects/{file_name}" '

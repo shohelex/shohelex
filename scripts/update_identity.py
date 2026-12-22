@@ -18,8 +18,9 @@ PROFILE = ROOT / "profile.json"
 README = ROOT / "README.md"
 TEMPLATE = ROOT / "assets" / "source" / "design.html"
 IMAGES = ROOT / "assets" / "identity"
-HERO_SIZE = (880, 176)
-LINK_SIZE = (420, 46)
+GAP = 7  # clear space under each image, because GitHub stacks images with none
+HERO_SIZE = (880, 200 + GAP)
+LINK_SIZE = (438, 52 + GAP)
 INTERESTS_WIDTH = 880
 BROWSERS = (
     r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
@@ -166,7 +167,7 @@ def draw(profile, files, template):
         def size(section):
             if section == "hero":
                 return HERO_SIZE
-            return (INTERESTS_WIDTH, height) if section == "interests" else LINK_SIZE
+            return (INTERESTS_WIDTH, height + GAP) if section == "interests" else LINK_SIZE
 
         with ThreadPoolExecutor(max_workers=4) as pool:
             jobs = [

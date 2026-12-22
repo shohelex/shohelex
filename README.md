@@ -1,9 +1,9 @@
 <!-- identity:start -->
 <p align="center">
-  <img src="assets/identity/hero-31a5b2954a.png" width="804" alt="Md Shohel Khan. PhD student at Bangladesh University of Engineering and Technology and Technical Advisor at Asian Trade Corporation" />
-  <img src="assets/identity/interests-6f80396293.png" width="804" alt="Research interests: Cloud Computing, Distributed Systems, Security and Privacy, Intrusion Detection System, Agentic AI, Microservice Architecture, Federated Learning, Kubernetes, Research Tools." />
-  <a href="https://scholar.google.com/citations?user=6rIIH8IAAAAJ&amp;hl=en"><img src="assets/identity/link-1-f83378b5f4.png" width="400" alt="Google Scholar: Publications and citations" /></a>
-  <a href="https://www.researchgate.net/profile/Md-Khan-115"><img src="assets/identity/link-2-0711c8d755.png" width="400" alt="ResearchGate: Research profile" /></a>
+  <img src="assets/identity/hero-5200eb2518.png" width="804" alt="Md Shohel Khan. PhD student at Bangladesh University of Engineering and Technology and Technical Advisor at Asian Trade Corporation" />
+  <img src="assets/identity/interests-d18d693bd0.png" width="804" alt="Research interests: Cloud Computing, Distributed Systems, Security and Privacy, Intrusion Detection System, Agentic AI, Microservice Architecture, Federated Learning, Kubernetes, Research Tools." />
+  <a href="https://scholar.google.com/citations?user=6rIIH8IAAAAJ&amp;hl=en"><img src="assets/identity/link-1-fe25668121.png" width="400" alt="Google Scholar: Publications and citations" /></a>
+  <a href="https://www.researchgate.net/profile/Md-Khan-115"><img src="assets/identity/link-2-7a4de89332.png" width="400" alt="ResearchGate: Research profile" /></a>
 </p>
 <!-- identity:end -->
 
@@ -26,19 +26,23 @@
 </p>
 <!-- papers:end -->
 
+<h3 align="center">Projects</h3>
+
 <!-- projects:start -->
 <p align="center">
-  <a href="https://github.com/shohelex/slow-internet-fix"><img src="assets/projects/slow-internet-fix.svg" width="400" alt="slow-internet-fix: Windows toolkit that watches a flaky Wi-Fi connection: a background watchdog that applies gentle fixes by itself, and a live local dashboard with one-click fixes" /></a>
-  <a href="https://github.com/shohelex/dengue-alert-benchmark"><img src="assets/projects/dengue-alert-benchmark.svg" width="400" alt="dengue-alert-benchmark: Python project" /></a>
-  <a href="https://github.com/shohelex/Accounted_Ingestion"><img src="assets/projects/accounted_ingestion.svg" width="400" alt="Accounted_Ingestion: Python project" /></a>
+  <a href="https://github.com/shohelex/slow-internet-fix"><img src="assets/projects/slow-internet-fix.svg" width="400" alt="slow-internet-fix: Finds and fixes flaky Wi-Fi on Windows" /></a>
+  <a href="https://github.com/shohelex/dengue-alert-benchmark"><img src="assets/projects/dengue-alert-benchmark.svg" width="400" alt="dengue-alert-benchmark: Benchmark of dengue outbreak alert rules" /></a>
+  <a href="https://github.com/shohelex/Accounted_Ingestion"><img src="assets/projects/accounted_ingestion.svg" width="400" alt="Accounted_Ingestion: Verifiable ingestion of provenance events" /></a>
   <a href="https://github.com/shohelex/duplex-guard"><img src="assets/projects/duplex-guard.svg" width="400" alt="duplex-guard: Reliable 2-sided printing on Windows from any app" /></a>
   <a href="https://github.com/shohelex/spectra-federated-backdoor"><img src="assets/projects/spectra-federated-backdoor.svg" width="400" alt="spectra-federated-backdoor: PPO-driven backdoor attack on federated learning" /></a>
   <a href="https://github.com/shohelex/latex-sidekick"><img src="assets/projects/latex-sidekick.svg" width="400" alt="latex-sidekick: LaTeX papers like Overleaf, on your own machine" /></a>
+  <a href="https://github.com/shohelex/Kubernetes_Research_V1"><img src="assets/projects/kubernetes_research_v1.svg" width="400" alt="Kubernetes_Research_V1: Multi-cluster pod scheduling with data residency" /></a>
+  <a href="https://github.com/shohelex/avoid-desk-rejection"><img src="assets/projects/avoid-desk-rejection.svg" width="400" alt="avoid-desk-rejection: Screens a manuscript the way a journal editor does" /></a>
 </p>
 <!-- projects:end -->
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=shohelex&background=FFFFFF&border=E3E8F0&stroke=E3E8F0&ring=E0902F&fire=C2442B&currStreakLabel=A8620F&currStreakNum=0F1521&sideNums=0F1521&sideLabels=1F2937&dates=4F5B70&border_radius=16&card_width=880&card_height=170&disable_animations=true" width="804" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com/?user=shohelex&background=FFFFFF&border=DFE5EE&stroke=DFE5EE&ring=1D4ED8&fire=E2573A&currStreakLabel=1D4ED8&currStreakNum=0B1220&sideNums=0B1220&sideLabels=334155&dates=526075&border_radius=14&card_width=880&card_height=170&disable_animations=true" width="804" alt="GitHub contribution streak" />
 </p>
 
 <!-- contact:start -->
@@ -48,5 +52,5 @@
 <!-- contact:end -->
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shohelex&label=profile%20views&color=c2442b&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=shohelex&label=profile%20views&color=1d4ed8&style=flat-square" alt="Profile views" />
 </p>

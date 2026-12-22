@@ -1,5 +1,5 @@
 {
-  "limit": 6,
+  "limit": 8,
   "skip": [
     "shohelex"
   ],
@@ -23,6 +23,18 @@
     "Kubernetes_Research_V1": {
       "kind": "Research",
       "description": "Multi-cluster pod scheduling with data residency"
+    },
+    "slow-internet-fix": {
+      "kind": "Windows tool",
+      "description": "Finds and fixes flaky Wi-Fi on Windows"
+    },
+    "dengue-alert-benchmark": {
+      "kind": "Research",
+      "description": "Benchmark of dengue outbreak alert rules"
+    },
+    "Accounted_Ingestion": {
+      "kind": "Research",
+      "description": "Verifiable ingestion of provenance events"
     }
   }
 }
