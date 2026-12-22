@@ -17,7 +17,7 @@ import sys
 import urllib.request
 from pathlib import Path
 
-from update_papers import ACCENT, FAINT, INK, SANS, WASH, frame, shorten
+from update_papers import ACCENT, BOLD, FAINT, SANS, WASH, frame, shorten
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "projects.json"
@@ -98,7 +98,7 @@ def card(project):
         f'<rect x="16" y="22" width="40" height="40" rx="10" fill="{WASH}"/>\n'
         f'<g transform="translate(23.500 29.500) scale(.74)" fill="none" stroke="{ACCENT}" stroke-width="2.300" '
         f'stroke-linecap="round" stroke-linejoin="round">{icon}</g>\n'
-        f'<text x="70" y="38" font-family="{SANS}" font-size="15" font-weight="600" fill="{INK}">{name}</text>\n'
+        f'<text x="70" y="38" font-family="{SANS}" font-size="15" font-weight="600" fill="{BOLD}">{name}</text>\n'
         f'<text x="384" y="37" text-anchor="end" font-family="{SANS}" font-size="11.500" '
         f'font-weight="500" fill="{ACCENT}">{kind}</text>\n'
         f'<text x="70" y="59" font-family="{SANS}" font-size="12.500" fill="{FAINT}">{text}</text>'

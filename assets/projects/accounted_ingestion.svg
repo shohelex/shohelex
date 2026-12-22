@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="90" viewBox="0 0 400 90">
-<rect x=".5" y=".5" width="399" height="83" rx="12" fill="#fff" stroke="#dfe5ee"/>
-<rect x="16" y="22" width="40" height="40" rx="10" fill="#eef3fe"/>
-<g transform="translate(23.500 29.500) scale(.74)" fill="none" stroke="#1d4ed8" stroke-width="2.300" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3l12 5v9c0 7-5 12-12 14C10 29 5 24 5 17V8z"/><path d="M11 17l4.500 4.500 8-9"/></g>
-<text x="70" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#0b1220">Accounted_Ingestion</text>
-<text x="384" y="37" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.500" font-weight="500" fill="#1d4ed8">Research</text>
-<text x="70" y="59" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.500" fill="#526075">Verifiable ingestion of provenance events</text>
+<rect x=".5" y=".5" width="399" height="83" rx="12" fill="#ffffff" stroke="#dcdcdf"/>
+<rect x="16" y="22" width="40" height="40" rx="10" fill="#f1f1f3"/>
+<g transform="translate(23.500 29.500) scale(.74)" fill="none" stroke="#111113" stroke-width="2.300" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3l12 5v9c0 7-5 12-12 14C10 29 5 24 5 17V8z"/><path d="M11 17l4.500 4.500 8-9"/></g>
+<text x="70" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#8b1a1a">Accounted_Ingestion</text>
+<text x="384" y="37" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.500" font-weight="500" fill="#111113">Research</text>
+<text x="70" y="59" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.500" fill="#5b5b63">Verifiable ingestion of provenance events</text>
 </svg>

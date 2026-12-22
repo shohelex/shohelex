@@ -34,7 +34,7 @@ CARD_WIDTH, CHIP_WIDTH, ROW_HEIGHT = 712, 88, 72
 GAP = 6  # clear space under each card, because GitHub stacks images with none
 LINE_LENGTH = 88
 VENUE_LENGTH = 104
-ACCENT, WASH, INK, FAINT = "#1d4ed8", "#eef3fe", "#0b1220", "#526075"
+ACCENT, WASH, BOLD, FAINT = "#111113", "#f1f1f3", "#8b1a1a", "#5b5b63"
 SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif"
 
 
@@ -223,7 +223,7 @@ def frame(width, body, height=ROW_HEIGHT):
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height + GAP}" '
         f'viewBox="0 0 {width} {height + GAP}">\n'
-        f'<rect x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="12" fill="#fff" stroke="#dfe5ee"/>\n'
+        f'<rect x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="12" fill="#ffffff" stroke="#dcdcdf"/>\n'
         f'{body}\n</svg>\n'
     )
 
@@ -234,7 +234,7 @@ def card(paper):
     top = 26 if len(lines) == 2 else 32
     title = "".join(
         f'<text x="76" y="{top + index * 18}" font-family="{SANS}" font-size="14" '
-        f'font-weight="600" fill="{INK}">{html.escape(line)}</text>\n'
+        f'font-weight="600" fill="{BOLD}">{html.escape(line)}</text>\n'
         for index, line in enumerate(lines)
     )
     baseline = top + len(lines) * 18
@@ -244,12 +244,12 @@ def card(paper):
         tag = (
             f'<rect x="76" y="{baseline - 12.5}" width="58" height="17" rx="5" fill="{WASH}"/>\n'
             f'<text x="105" y="{baseline}" text-anchor="middle" font-family="{SANS}" font-size="10.500" '
-            f'font-weight="600" fill="{ACCENT}">Preprint</text>\n'
+            f'font-weight="600" fill="{BOLD}">Preprint</text>\n'
         )
     venue = html.escape(shorten(paper.get("venue") or "", venue_limit))
     return frame(CARD_WIDTH, (
         f'<text x="40" y="41" text-anchor="middle" font-family="{SANS}" font-size="14" '
-        f'font-weight="600" fill="{ACCENT}">{year}</text>\n'
+        f'font-weight="600" fill="{BOLD}">{year}</text>\n'
         f'{title}{tag}<text x="{venue_x}" y="{baseline}" font-family="{SANS}" font-size="12" '
         f'fill="{FAINT}">{venue}</text>'
     ))
@@ -258,7 +258,7 @@ def card(paper):
 def chip(label):
     return frame(CHIP_WIDTH, (
         f'<text x="{CHIP_WIDTH / 2}" y="41" text-anchor="middle" font-family="{SANS}" font-size="14" '
-        f'font-weight="600" fill="{ACCENT}">{label} ↗</text>'
+        f'font-weight="600" fill="{BOLD}">{label} ↗</text>'
     ))
 
 

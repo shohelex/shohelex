@@ -1,13 +1,13 @@
 <!-- identity:start -->
 <p align="center">
-  <img src="assets/identity/hero-5200eb2518.png" width="804" alt="Md Shohel Khan. PhD student at Bangladesh University of Engineering and Technology and Technical Advisor at Asian Trade Corporation" />
-  <img src="assets/identity/interests-d18d693bd0.png" width="804" alt="Research interests: Cloud Computing, Distributed Systems, Security and Privacy, Intrusion Detection System, Agentic AI, Microservice Architecture, Federated Learning, Kubernetes, Research Tools." />
-  <a href="https://scholar.google.com/citations?user=6rIIH8IAAAAJ&amp;hl=en"><img src="assets/identity/link-1-fe25668121.png" width="400" alt="Google Scholar: Publications and citations" /></a>
-  <a href="https://www.researchgate.net/profile/Md-Khan-115"><img src="assets/identity/link-2-7a4de89332.png" width="400" alt="ResearchGate: Research profile" /></a>
+  <img src="assets/identity/hero-2140b2744c.png" width="804" alt="Md Shohel Khan. PhD student at Bangladesh University of Engineering and Technology and Technical Advisor at Asian Trade Corporation" />
+  <img src="assets/identity/interests-c39a70543f.png" width="804" alt="Research interests: Cloud Computing, Distributed Systems, Security and Privacy, Intrusion Detection System, Agentic AI, Microservice Architecture, Federated Learning, Kubernetes, Research Tools." />
+  <a href="https://scholar.google.com/citations?user=6rIIH8IAAAAJ&amp;hl=en"><img src="assets/identity/link-1-e57f373cee.png" width="400" alt="Google Scholar: Publications and citations" /></a>
+  <a href="https://www.researchgate.net/profile/Md-Khan-115"><img src="assets/identity/link-2-872a0505cd.png" width="400" alt="ResearchGate: Research profile" /></a>
 </p>
 <!-- identity:end -->
 
-<h3 align="center">Publications</h3>
+<h3 align="center"><img src="assets/headings/publications.svg" width="160" alt="Publications" /></h3>
 
 <!-- papers:start -->
 <p align="center">
@@ -26,7 +26,7 @@
 </p>
 <!-- papers:end -->
 
-<h3 align="center">Projects</h3>
+<h3 align="center"><img src="assets/headings/projects.svg" width="160" alt="Projects" /></h3>
 
 <!-- projects:start -->
 <p align="center">
@@ -42,7 +42,7 @@
 <!-- projects:end -->
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=shohelex&background=FFFFFF&border=DFE5EE&stroke=DFE5EE&ring=1D4ED8&fire=E2573A&currStreakLabel=1D4ED8&currStreakNum=0B1220&sideNums=0B1220&sideLabels=334155&dates=526075&border_radius=14&card_width=880&card_height=170&disable_animations=true" width="804" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com/?user=shohelex&background=ffffff&border=dcdcdf&stroke=dcdcdf&ring=111113&fire=A82A2A&currStreakLabel=8B1A1A&currStreakNum=8B1A1A&sideNums=8B1A1A&sideLabels=36363b&dates=5b5b63&border_radius=14&card_width=880&card_height=170&disable_animations=true" width="804" alt="GitHub contribution streak" />
 </p>
 
 <!-- contact:start -->
@@ -52,5 +52,5 @@
 <!-- contact:end -->
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shohelex&label=profile%20views&color=1d4ed8&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=shohelex&label=profile%20views&color=111113&style=flat-square" alt="Profile views" />
 </p>

@@ -11,41 +11,41 @@
 -->
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=block" rel="stylesheet">
 <style>
-  :root { --line: #dfe5ee; --text: #0b1220; --muted: #334155; --faint: #526075; --accent: #1d4ed8; --wash: #eef3fe; }
+  :root { --line: #dcdcdf; --text: #0a0a0b; --muted: #36363b; --faint: #5b5b63; --accent: #111113; --bold: #8b1a1a; --wash: #f1f1f3; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html, body { background: transparent; }
   body { font-family: Inter, sans-serif; color: var(--text); -webkit-font-smoothing: antialiased; }
   section { display: none; }
   section.shown { display: block; }
 
-  .panel { background: #fff; border-radius: 14px; box-shadow: inset 0 0 0 1px var(--line); overflow: hidden; }
+  .panel { background: #ffffff; border-radius: 14px; box-shadow: inset 0 0 0 1px var(--line); overflow: hidden; }
 
   /* Hero */
-  .hero { position: relative; width: 880px; height: 200px; background: linear-gradient(100deg, #fff 48%, #edf3ff); }
+  .hero { position: relative; width: 880px; height: 200px; background: linear-gradient(100deg, #ffffff 48%, #ececef); }
   #scene { position: absolute; inset: 0; width: 880px; height: 200px; }
   .copy { position: absolute; left: 36px; top: 50%; transform: translateY(-50%); }
   .hello { font-size: 15px; font-weight: 500; line-height: 1; color: var(--accent); }
-  h1 { margin-top: 10px; font: 700 44px/1.05 Inter, sans-serif; letter-spacing: -.03em; }
+  h1 { margin-top: 10px; font: 700 44px/1.05 Inter, sans-serif; letter-spacing: -.03em; color: var(--bold); }
   .role { margin-top: 14px; font-size: 14.5px; font-weight: 500; line-height: 1.35; color: var(--muted); }
   .role + .role { margin-top: 3px; }
 
   /* Research interests */
   .interests { display: flex; align-items: center; gap: 28px; width: 880px; min-height: 100px; padding: 16px 24px 16px 36px; }
-  .interests strong { flex: none; font: 600 16px/1.3 Inter, sans-serif; letter-spacing: -.01em; }
+  .interests strong { flex: none; color: var(--bold); font: 600 16px/1.3 Inter, sans-serif; letter-spacing: -.01em; }
   .interests ul { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; }
   .interests li {
     padding: 8px 12px; border-radius: 8px; background: var(--wash);
-    font: 500 13.5px/1 Inter, sans-serif; color: #1e3a8a; white-space: nowrap;
+    font: 500 13.5px/1 Inter, sans-serif; color: #1c1c1f; white-space: nowrap;
   }
 
   /* Profile links */
   .link { display: flex; align-items: center; gap: 11px; width: 438px; height: 52px; padding: 0 18px 0 12px; }
   .mark {
     display: grid; place-items: center; flex: none; width: 30px; height: 30px; border-radius: 8px;
-    background: var(--wash); font: 600 12px/1 Inter, sans-serif; color: var(--accent);
+    background: var(--wash); font: 600 12px/1 Inter, sans-serif; color: var(--bold);
   }
   .mark svg { width: 19px; height: 19px; fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-  .link strong { font: 600 14.5px/1 Inter, sans-serif; white-space: nowrap; }
+  .link strong { color: var(--bold); font: 600 14.5px/1 Inter, sans-serif; white-space: nowrap; }
   .link small { font: 400 12.5px/1 Inter, sans-serif; color: var(--faint); white-space: nowrap; }
   .link .go { margin-left: auto; font: 500 16px/1 Inter, sans-serif; color: var(--accent); }
 </style>
@@ -118,8 +118,8 @@
   // Cluster motif: nodes on a grid, and one pod about to land on a free slot.
   const UNIT = 21, ORIGIN = { x: 716, y: 44 }, COLS = 7, ROWS = 6;
   const BLUES = {
-    light: ['#dbe6ff', '#b9cdfb', '#9db8f6'], mid: ['#8fb0fb', '#5f8bf3', '#3f6fe6'],
-    deep: ['#4f7df0', '#2457d6', '#1a43ad'], pod: ['#ffb199', '#fb7a57', '#e2573a'],
+    light: ['#f4f4f6', '#dcdce0', '#c6c6cc'], mid: ['#b4b4bb', '#8e8e97', '#74747d'],
+    deep: ['#55555d', '#2f2f35', '#1b1b1f'], pod: ['#d46a66', '#a82a2a', '#7c1414'],
   };
   const project = (x, y, z) => [ORIGIN.x + (x - y) * .866 * UNIT, ORIGIN.y + (x + y) * .5 * UNIT - z * UNIT];
   const shape = (points, attrs) => {
@@ -136,10 +136,10 @@
     shape([[a, b, h], [c, b, h], [c, d, h], [a, d, h]], { fill: top });
   };
   for (let x = 0; x < COLS; x += 1) {
-    for (let y = 0; y < ROWS; y += 1) tile(x, y, { fill: '#fff', 'fill-opacity': .75, stroke: '#cddaf5', 'stroke-width': 1 });
+    for (let y = 0; y < ROWS; y += 1) tile(x, y, { fill: '#fff', 'fill-opacity': .75, stroke: '#d6d6db', 'stroke-width': 1 });
   }
   const slot = [4, 3];
-  tile(...slot, { fill: '#ffe4dc', stroke: '#fb7a57', 'stroke-width': 1.2 });
+  tile(...slot, { fill: '#f7dedd', stroke: '#a82a2a', 'stroke-width': 1.2 });
   const towers = [
     [0, 1, 1.1, 'light'], [1, 0, .7, 'light'], [3, 0, 1.6, 'mid'], [5, 0, .9, 'light'], [1, 2, 1.9, 'deep'],
     [2, 1, .8, 'mid'], [0, 4, .8, 'mid'], [2, 4, 1.2, 'light'], [6, 1, 1.4, 'deep'], [5, 2, .6, 'mid'],
@@ -151,7 +151,7 @@
   const [, toY] = project(slot[0] + .5, slot[1] + .5, 0);
   const drop = document.createElementNS(NS, 'path');
   drop.setAttribute('d', `M${fromX} ${fromY}V${toY}`);
-  Object.entries({ stroke: '#e2573a', 'stroke-width': 1.6, 'stroke-dasharray': '2 4', 'stroke-linecap': 'round' })
+  Object.entries({ stroke: '#a82a2a', 'stroke-width': 1.6, 'stroke-dasharray': '2 4', 'stroke-linecap': 'round' })
     .forEach(([key, value]) => drop.setAttribute(key, value));
   scene.appendChild(drop);
   block(...slot, 2.1, .76, BLUES.pod);
