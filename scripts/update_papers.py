@@ -30,9 +30,9 @@ END = "<!-- papers:end -->"
 
 PREPRINT_VENUES = re.compile(r"arxiv|ssrn|biorxiv|medrxiv|techrxiv|chemrxiv|engrxiv|research square|\bpreprints?\b", re.I)
 PAPERS_DIR = ROOT / "assets" / "papers"
-CARD_WIDTH, CHIP_WIDTH, ROW_HEIGHT = 712, 88, 72
+CARD_WIDTH, CHIP_WIDTH, ROW_HEIGHT = 712, 88, 84
 GAP = 6  # clear space under each card, because GitHub stacks images with none
-LINE_LENGTH = 88
+LINE_LENGTH = 60
 VENUE_LENGTH = 104
 ACCENT, WASH, BOLD, FAINT = "#111113", "#f1f1f3", "#8b1a1a", "#5b5b63"
 SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif"
@@ -207,16 +207,13 @@ def shorten(text, limit):
 
 
 def wrap(title):
-    """Split a title over at most two lines of roughly equal length."""
+    """Fill the first line before starting a second, so titles end at a similar right edge."""
     if len(title) <= LINE_LENGTH:
         return [title]
-    words = title.split()
-    splits = [(" ".join(words[:i]), " ".join(words[i:])) for i in range(1, len(words))]
-    fitting = [pair for pair in splits if len(pair[0]) <= LINE_LENGTH]
-    if not fitting:
+    first = title[:LINE_LENGTH + 1].rsplit(" ", 1)[0]
+    if len(first) > LINE_LENGTH:
         return [shorten(title, LINE_LENGTH)]
-    first, rest = min(fitting, key=lambda pair: abs(len(pair[0]) - len(pair[1])))
-    return [first, shorten(rest, LINE_LENGTH)]
+    return [first, shorten(title[len(first):].strip(), LINE_LENGTH)]
 
 
 def frame(width, body, height=ROW_HEIGHT):
@@ -231,13 +228,13 @@ def frame(width, body, height=ROW_HEIGHT):
 def card(paper):
     year = html.escape(str(paper["year"] or "—"))
     lines = wrap(paper["title"])
-    top = 26 if len(lines) == 2 else 32
+    top = 28 if len(lines) == 2 else 38
     title = "".join(
-        f'<text x="76" y="{top + index * 18}" font-family="{SANS}" font-size="14" '
+        f'<text x="76" y="{top + index * 20}" font-family="{SANS}" font-size="16" '
         f'font-weight="600" fill="{BOLD}">{html.escape(line)}</text>\n'
         for index, line in enumerate(lines)
     )
-    baseline = top + len(lines) * 18
+    baseline = top + len(lines) * 20
     tag, venue_x, venue_limit = "", 76, VENUE_LENGTH
     if is_preprint(paper):
         venue_x, venue_limit = 142, VENUE_LENGTH - 12
@@ -246,9 +243,11 @@ def card(paper):
             f'<text x="105" y="{baseline}" text-anchor="middle" font-family="{SANS}" font-size="10.500" '
             f'font-weight="600" fill="{BOLD}">Preprint</text>\n'
         )
-    venue = html.escape(shorten(paper.get("venue") or "", venue_limit))
+    # The year is already on the left, so "2020 11th IEEE..." doesn't need to repeat it.
+    venue = re.sub(rf"^{year}\s+", "", paper.get("venue") or "")
+    venue = html.escape(shorten(venue, venue_limit))
     return frame(CARD_WIDTH, (
-        f'<text x="40" y="41" text-anchor="middle" font-family="{SANS}" font-size="14" '
+        f'<text x="40" y="47" text-anchor="middle" font-family="{SANS}" font-size="14" '
         f'font-weight="600" fill="{BOLD}">{year}</text>\n'
         f'{title}{tag}<text x="{venue_x}" y="{baseline}" font-family="{SANS}" font-size="12" '
         f'fill="{FAINT}">{venue}</text>'
@@ -257,7 +256,7 @@ def card(paper):
 
 def chip(label):
     return frame(CHIP_WIDTH, (
-        f'<text x="{CHIP_WIDTH / 2}" y="41" text-anchor="middle" font-family="{SANS}" font-size="14" '
+        f'<text x="{CHIP_WIDTH / 2}" y="47" text-anchor="middle" font-family="{SANS}" font-size="14" '
         f'font-weight="600" fill="{BOLD}">{label} ↗</text>'
     ))
 

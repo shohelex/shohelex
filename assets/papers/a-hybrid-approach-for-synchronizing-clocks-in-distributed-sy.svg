@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="712" height="78" viewBox="0 0 712 78">
-<rect x=".5" y=".5" width="711" height="71" rx="12" fill="#ffffff" stroke="#dcdcdf"/>
-<text x="40" y="41" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#8b1a1a">2019</text>
-<text x="76" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#8b1a1a">A Hybrid Approach for Synchronizing Clocks in Distributed Systems</text>
-<text x="76" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#5b5b63">International Conference on Cloud Computing, 271-286</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="712" height="90" viewBox="0 0 712 90">
+<rect x=".5" y=".5" width="711" height="83" rx="12" fill="#ffffff" stroke="#dcdcdf"/>
+<text x="40" y="47" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#8b1a1a">2019</text>
+<text x="76" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#8b1a1a">A Hybrid Approach for Synchronizing Clocks in Distributed</text>
+<text x="76" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#8b1a1a">Systems</text>
+<text x="76" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#5b5b63">International Conference on Cloud Computing, 271-286</text>
 </svg>
