@@ -30,14 +30,14 @@
 
 <!-- projects:start -->
 <p align="center">
+  <a href="https://github.com/shohelex/Daylight"><img src="assets/projects/daylight.svg" width="400" alt="Daylight: Daylight is an Android app for daily worship and planning" /></a>
+  <a href="https://github.com/shohelex/shohelex.github.io"><img src="assets/projects/shohelex.github.io.svg" width="400" alt="shohelex.github.io: Daylight for Android · Home, privacy policy and terms of service" /></a>
   <a href="https://github.com/shohelex/slow-internet-fix"><img src="assets/projects/slow-internet-fix.svg" width="400" alt="slow-internet-fix: Finds and fixes flaky Wi-Fi on Windows" /></a>
   <a href="https://github.com/shohelex/dengue-alert-benchmark"><img src="assets/projects/dengue-alert-benchmark.svg" width="400" alt="dengue-alert-benchmark: Benchmark of dengue outbreak alert rules" /></a>
   <a href="https://github.com/shohelex/Accounted_Ingestion"><img src="assets/projects/accounted_ingestion.svg" width="400" alt="Accounted_Ingestion: Verifiable ingestion of provenance events" /></a>
   <a href="https://github.com/shohelex/duplex-guard"><img src="assets/projects/duplex-guard.svg" width="400" alt="duplex-guard: Reliable 2-sided printing on Windows from any app" /></a>
   <a href="https://github.com/shohelex/spectra-federated-backdoor"><img src="assets/projects/spectra-federated-backdoor.svg" width="400" alt="spectra-federated-backdoor: PPO-driven backdoor attack on federated learning" /></a>
   <a href="https://github.com/shohelex/latex-sidekick"><img src="assets/projects/latex-sidekick.svg" width="400" alt="latex-sidekick: LaTeX papers like Overleaf, on your own machine" /></a>
-  <a href="https://github.com/shohelex/Kubernetes_Research_V1"><img src="assets/projects/kubernetes_research_v1.svg" width="400" alt="Kubernetes_Research_V1: Multi-cluster pod scheduling with data residency" /></a>
-  <a href="https://github.com/shohelex/avoid-desk-rejection"><img src="assets/projects/avoid-desk-rejection.svg" width="400" alt="avoid-desk-rejection: Screens a manuscript the way a journal editor does" /></a>
 </p>
 <!-- projects:end -->
 
