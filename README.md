@@ -31,7 +31,7 @@
 <!-- projects:start -->
 <p align="center">
   <a href="https://github.com/shohelex/Daylight"><img src="assets/projects/daylight.svg" width="400" alt="Daylight: Daylight is an Android app for daily worship and planning" /></a>
-  <a href="https://github.com/shohelex/shohelex.github.io"><img src="assets/projects/shohelex.github.io.svg" width="400" alt="shohelex.github.io: Daylight for Android · Home, privacy policy and terms of service" /></a>
+  <a href="https://github.com/shohelex/shohelex.github.io"><img src="assets/projects/shohelex.github.io.svg" width="400" alt="shohelex.github.io: Portfolio of Md Shohel Khan" /></a>
   <a href="https://github.com/shohelex/slow-internet-fix"><img src="assets/projects/slow-internet-fix.svg" width="400" alt="slow-internet-fix: Finds and fixes flaky Wi-Fi on Windows" /></a>
   <a href="https://github.com/shohelex/dengue-alert-benchmark"><img src="assets/projects/dengue-alert-benchmark.svg" width="400" alt="dengue-alert-benchmark: Benchmark of dengue outbreak alert rules" /></a>
   <a href="https://github.com/shohelex/Accounted_Ingestion"><img src="assets/projects/accounted_ingestion.svg" width="400" alt="Accounted_Ingestion: Verifiable ingestion of provenance events" /></a>
