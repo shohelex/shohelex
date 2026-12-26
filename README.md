@@ -32,12 +32,12 @@
 <p align="center">
   <a href="https://github.com/shohelex/Daylight"><img src="assets/projects/daylight.svg" width="400" alt="Daylight: Daylight is an Android app for daily worship and planning" /></a>
   <a href="https://github.com/shohelex/shohelex.github.io"><img src="assets/projects/shohelex.github.io.svg" width="400" alt="shohelex.github.io: Portfolio of Md Shohel Khan" /></a>
+  <a href="https://github.com/shohelex/Mirsaad_ModelContextProtocol_The_Gateway"><img src="assets/projects/mirsaad_modelcontextprotocol_the_gateway.svg" width="400" alt="Mirsaad_ModelContextProtocol_The_Gateway: Python project" /></a>
   <a href="https://github.com/shohelex/slow-internet-fix"><img src="assets/projects/slow-internet-fix.svg" width="400" alt="slow-internet-fix: Finds and fixes flaky Wi-Fi on Windows" /></a>
   <a href="https://github.com/shohelex/dengue-alert-benchmark"><img src="assets/projects/dengue-alert-benchmark.svg" width="400" alt="dengue-alert-benchmark: Benchmark of dengue outbreak alert rules" /></a>
   <a href="https://github.com/shohelex/Accounted_Ingestion"><img src="assets/projects/accounted_ingestion.svg" width="400" alt="Accounted_Ingestion: Verifiable ingestion of provenance events" /></a>
   <a href="https://github.com/shohelex/duplex-guard"><img src="assets/projects/duplex-guard.svg" width="400" alt="duplex-guard: Reliable 2-sided printing on Windows from any app" /></a>
   <a href="https://github.com/shohelex/spectra-federated-backdoor"><img src="assets/projects/spectra-federated-backdoor.svg" width="400" alt="spectra-federated-backdoor: PPO-driven backdoor attack on federated learning" /></a>
-  <a href="https://github.com/shohelex/latex-sidekick"><img src="assets/projects/latex-sidekick.svg" width="400" alt="latex-sidekick: LaTeX papers like Overleaf, on your own machine" /></a>
 </p>
 <!-- projects:end -->
 
