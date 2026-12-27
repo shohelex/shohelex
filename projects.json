@@ -1,7 +1,8 @@
 {
-  "limit": 8,
+  "limit": 10,
   "skip": [
-    "shohelex"
+    "shohelex",
+    "shohelex.github.io"
   ],
   "text": {
     "avoid-desk-rejection": {
@@ -35,6 +36,10 @@
     "Accounted_Ingestion": {
       "kind": "Research",
       "description": "Verifiable ingestion of provenance events"
+    },
+    "Daylight": {
+      "kind": "Android app",
+      "description": "Android app for daily worship and planning"
     }
   }
 }
