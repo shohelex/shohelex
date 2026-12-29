@@ -40,6 +40,10 @@
     "Daylight": {
       "kind": "Android app",
       "description": "Android app for daily worship and planning"
+    },
+    "Mirsaad_ModelContextProtocol_The_Gateway": {
+      "kind": "Research",
+      "description": "Secures hidden calls between MCP servers"
     }
   }
 }

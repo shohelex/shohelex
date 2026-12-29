@@ -31,7 +31,7 @@
 <!-- projects:start -->
 <p align="center">
   <a href="https://github.com/shohelex/Daylight"><img src="assets/projects/daylight.svg" width="400" alt="Daylight: Android app for daily worship and planning" /></a>
-  <a href="https://github.com/shohelex/Mirsaad_ModelContextProtocol_The_Gateway"><img src="assets/projects/mirsaad_modelcontextprotocol_the_gateway.svg" width="400" alt="Mirsaad_ModelContextProtocol_The_Gateway: Python project" /></a>
+  <a href="https://github.com/shohelex/Mirsaad_ModelContextProtocol_The_Gateway"><img src="assets/projects/mirsaad_modelcontextprotocol_the_gateway.svg" width="400" alt="Mirsaad_ModelContextProtocol_The_Gateway: Secures hidden calls between MCP servers" /></a>
   <a href="https://github.com/shohelex/slow-internet-fix"><img src="assets/projects/slow-internet-fix.svg" width="400" alt="slow-internet-fix: Finds and fixes flaky Wi-Fi on Windows" /></a>
   <a href="https://github.com/shohelex/dengue-alert-benchmark"><img src="assets/projects/dengue-alert-benchmark.svg" width="400" alt="dengue-alert-benchmark: Benchmark of dengue outbreak alert rules" /></a>
   <a href="https://github.com/shohelex/Accounted_Ingestion"><img src="assets/projects/accounted_ingestion.svg" width="400" alt="Accounted_Ingestion: Verifiable ingestion of provenance events" /></a>
