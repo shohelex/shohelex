@@ -1,6 +1,6 @@
 """Draw the contribution streak card from GitHub's own contribution calendar.
 
-Run by .github/workflows/update-streak.yml every two hours. The card is saved on the separate
+Run by .github/workflows/update-streak.yml every half hour. The card is saved on the separate
 "streak" branch, because work outside the main branch doesn't count as a contribution: updating
 the card can never lengthen the streak it shows.
 """

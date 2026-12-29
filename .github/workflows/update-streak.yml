@@ -2,7 +2,7 @@ name: Update streak
 
 on:
   schedule:
-    - cron: "23 */2 * * *"
+    - cron: "7,37 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -10,6 +10,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency: update-streak
 
@@ -24,6 +25,15 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 scripts/update_streak.py "$RUNNER_TEMP/streak.svg"
+
+      # GitHub pauses schedules after 60 quiet days. Enabling them again restarts that count.
+      - name: Keep the schedules on
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for workflow in update-streak.yml update-projects.yml; do
+            gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/$workflow/enable" || echo "::warning::Could not renew $workflow"
+          done
 
       # The streak branch holds one file and one commit, replaced each time the card changes.
       - name: Save it on the streak branch
