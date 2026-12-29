@@ -1,0 +1,42 @@
+name: Update streak
+
+on:
+  schedule:
+    - cron: "23 */2 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/update_streak.py, .github/workflows/update-streak.yml]
+
+permissions:
+  contents: write
+
+concurrency: update-streak
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Draw the card
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/update_streak.py "$RUNNER_TEMP/streak.svg"
+
+      # The streak branch holds one file and one commit, replaced each time the card changes.
+      - name: Save it on the streak branch
+        run: |
+          if git fetch --depth 1 origin streak 2>/dev/null && git show FETCH_HEAD:streak.svg | cmp -s - "$RUNNER_TEMP/streak.svg"; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name shohelex
+          git config user.email 66155135+shohelex@users.noreply.github.com
+          git checkout --orphan streak-card
+          git rm -rfq .
+          cp "$RUNNER_TEMP/streak.svg" streak.svg
+          git add streak.svg
+          git commit -qm "Update streak card"
+          git push --force origin streak-card:streak
