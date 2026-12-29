@@ -44,7 +44,7 @@
 <!-- projects:end -->
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=shohelex&background=ffffff&border=dcdcdf&stroke=dcdcdf&ring=111113&fire=A82A2A&currStreakLabel=8B1A1A&currStreakNum=8B1A1A&sideNums=8B1A1A&sideLabels=36363b&dates=5b5b63&border_radius=14&card_width=880&card_height=170&disable_animations=true" width="804" alt="GitHub contribution streak" />
+  <img src="https://raw.githubusercontent.com/shohelex/shohelex/streak/streak.svg" width="804" alt="GitHub contribution streak" />
 </p>
 
 <!-- contact:start -->
