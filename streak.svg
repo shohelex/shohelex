@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="170" viewBox="0 0 880 170">
+<rect x=".5" y=".5" width="879" height="169" rx="14" fill="#ffffff" stroke="#dcdcdf"/>
+<path d="M293.3 22V148M586.7 22V148" stroke="#dcdcdf"/>
+<text x="146.66666666666666" y="67" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#8b1a1a">655</text>
+<text x="146.66666666666666" y="103" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#36363b">Total Contributions</text>
+<text x="146.66666666666666" y="134" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#5b5b63">May 30, 2020 – Present</text>
+<circle cx="440.0" cy="60" r="40" fill="none" stroke="#111113" stroke-width="5"/>
+<path transform="translate(440.0 8)" d="M1 0C2 7 10 10 10 19A10 10 0 0 1-10 19C-10 14-7 12-6 8C-4 10-3 11-3 13C0 10 1 5 1 0Z" fill="#a82a2a" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke"/>
+<path transform="translate(440.0 8)" d="M0 16C1 19 4 20 4 23A4 4 0 0 1-4 23C-4 20-1 19 0 16Z" fill="#ffffff"/>
+<text x="440.0" y="70" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#8b1a1a">14</text>
+<text x="440.0" y="124" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#8b1a1a">Current Streak</text>
+<text x="440.0" y="150" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#5b5b63">Dec 19, 2026 – Jan 1, 2027</text>
+<text x="733.3333333333334" y="67" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#8b1a1a">17</text>
+<text x="733.3333333333334" y="103" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#36363b">Longest Streak</text>
+<text x="733.3333333333334" y="134" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#5b5b63">Nov 15, 2026 – Dec 1, 2026</text>
+</svg>
